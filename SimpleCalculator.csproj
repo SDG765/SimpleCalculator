@@ -6,6 +6,9 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.1.0</Version>
+    <Product>SimpleCalculator</Product>
+    <Company>Sean De Guzman</Company>
   </PropertyGroup>
 
 </Project>
